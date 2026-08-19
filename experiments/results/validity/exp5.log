@@ -1,0 +1,23 @@
+[12:04:04] exp5 valid grid built: (3000, 10), cols=['industrial_output_per_capita_desired', 'average_life_of_industrial_capital_2', 'average_life_of_land_normal', 'industrial_material_emissions_factor', 'desired_completed_family_size_normal', 'technology_development_delay', 'policy_year', 'zero_population_growth_time', 'fertility_control_effectiveness_time', 'land_life_policy_implementation_time']
+[world3_s0] tree fit in 5s -> 15 leaves
+[12:04:09] exp5 seed 0: 15 occupied leaves on grid (5s)
+[world3_s1] tree fit in 4s -> 15 leaves
+[12:04:13] exp5 seed 1: 15 occupied leaves on grid (5s)
+[world3_s2] tree fit in 4s -> 16 leaves
+[12:04:18] exp5 seed 2: 16 occupied leaves on grid (4s)
+[world3_s3] tree fit in 4s -> 15 leaves
+[12:04:22] exp5 seed 3: 15 occupied leaves on grid (4s)
+[world3_s4] tree fit in 4s -> 16 leaves
+[12:04:26] exp5 seed 4: 16 occupied leaves on grid (4s)
+[world3_s5] tree fit in 4s -> 16 leaves
+[12:04:30] exp5 seed 5: 16 occupied leaves on grid (4s)
+[world3_s6] tree fit in 4s -> 16 leaves
+[12:04:34] exp5 seed 6: 16 occupied leaves on grid (4s)
+[world3_s7] tree fit in 4s -> 15 leaves
+[12:04:39] exp5 seed 7: 15 occupied leaves on grid (4s)
+[world3_s8] tree fit in 4s -> 15 leaves
+[12:04:43] exp5 seed 8: 15 occupied leaves on grid (4s)
+[world3_s9] tree fit in 4s -> 16 leaves
+[12:04:47] exp5 seed 9: 16 occupied leaves on grid (4s)
+[12:04:47] exp5 done: pairwise ARI mean=0.589 min=0.393 max=0.865
+[12:04:47] exp5 finished in 44s

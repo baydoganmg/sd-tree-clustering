@@ -1,0 +1,7 @@
+depth,variable,count,freq
+0,temperature_adjustment_delay,20,1.0
+1,perception_delay,40,2.0
+2,perception_delay,37,1.85
+2,temperature_adjustment_delay,41,2.05
+3,perception_delay,21,1.05
+3,temperature_adjustment_delay,79,3.95

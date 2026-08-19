@@ -1,0 +1,18 @@
+{
+ "C7": "\u2022 desired_completed_family_size_normal \u2264 1.5397\n\u2022 fertility_control_effectiveness_time \u2264 1995",
+ "C5": "\u2022 desired_completed_family_size_normal \u2264 1.5397\n\u2022 fertility_control_effectiveness_time > 1995",
+ "C15": "\u2022 1.5397 < desired_completed_family_size_normal \u2264 1.80534\n\u2022 industrial_material_emissions_factor \u2264 0.113202",
+ "C13": "\u2022 1.5397 < desired_completed_family_size_normal \u2264 1.80534\n\u2022 industrial_material_emissions_factor > 0.113202",
+ "C12": "\u2022 1.80534 < desired_completed_family_size_normal \u2264 2.12483\n\u2022 industrial_material_emissions_factor \u2264 0.123974",
+ "C11": "\u2022 1.80534 < desired_completed_family_size_normal \u2264 2.12483\n\u2022 industrial_material_emissions_factor > 0.123974",
+ "C10": "\u2022 2.12483 < desired_completed_family_size_normal \u2264 2.42595\n\u2022 industrial_material_emissions_factor \u2264 0.134447",
+ "C16": "\u2022 2.12483 < desired_completed_family_size_normal \u2264 2.42595\n\u2022 industrial_material_emissions_factor > 0.134447",
+ "C9": "\u2022 2.42595 < desired_completed_family_size_normal \u2264 2.84817\n\u2022 industrial_material_emissions_factor \u2264 0.114393",
+ "C8": "\u2022 2.42595 < desired_completed_family_size_normal \u2264 2.84817\n\u2022 industrial_material_emissions_factor > 0.114393",
+ "C3": "\u2022 2.84817 < desired_completed_family_size_normal \u2264 3.47962\n\u2022 industrial_material_emissions_factor \u2264 0.12434",
+ "C4": "\u2022 2.84817 < desired_completed_family_size_normal \u2264 3.47962\n\u2022 industrial_material_emissions_factor > 0.12434",
+ "C14": "\u2022 average_life_of_industrial_capital_2 \u2264 13.1103\n\u2022 desired_completed_family_size_normal > 3.47962\n\u2022 fertility_control_effectiveness_time \u2264 1975",
+ "C6": "\u2022 average_life_of_industrial_capital_2 > 13.1103\n\u2022 desired_completed_family_size_normal > 3.47962\n\u2022 fertility_control_effectiveness_time \u2264 1975",
+ "C2": "\u2022 3.47962 < desired_completed_family_size_normal \u2264 4.05479\n\u2022 fertility_control_effectiveness_time > 1975",
+ "C1": "\u2022 desired_completed_family_size_normal > 4.05479\n\u2022 fertility_control_effectiveness_time > 1975"
+}

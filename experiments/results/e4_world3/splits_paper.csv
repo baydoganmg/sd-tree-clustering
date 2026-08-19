@@ -1,0 +1,15 @@
+depth,variable,threshold
+0,desired_completed_family_size_normal,2.3824498746713583
+1,desired_completed_family_size_normal,1.93939462177458
+2,desired_completed_family_size_normal,1.2633789114556868
+3,policy_year,1995.0
+3,desired_completed_family_size_normal,1.7112429264620372
+2,desired_completed_family_size_normal,2.130761331069457
+3,industrial_material_emissions_factor,0.132797436420315
+1,desired_completed_family_size_normal,3.3946745573341284
+2,desired_completed_family_size_normal,2.758219548056707
+3,industrial_material_emissions_factor,0.1177592643474582
+3,industrial_material_emissions_factor,0.1324417160603256
+2,fertility_control_effectiveness_time,1995.0
+3,industrial_material_emissions_factor,0.1277061124788847
+3,desired_completed_family_size_normal,4.143449059736929

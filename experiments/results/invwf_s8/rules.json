@@ -1,0 +1,18 @@
+{
+ "C14": "\u2022 inventory_adjustment_time \u2264 13.0636\n\u2022 productivity \u2264 0.209791\n\u2022 standard_workweek \u2264 26.1016",
+ "C15": "\u2022 inventory_adjustment_time > 13.0636\n\u2022 productivity \u2264 0.209791\n\u2022 standard_workweek \u2264 26.1016",
+ "C12": "\u2022 26.1016 < standard_workweek \u2264 38.486\n\u2022 productivity \u2264 0.160682",
+ "C8": "\u2022 0.160682 < productivity \u2264 0.209791\n\u2022 26.1016 < standard_workweek \u2264 38.486",
+ "C6": "\u2022 inventory_adjustment_time \u2264 9.99854\n\u2022 productivity > 0.209791\n\u2022 standard_workweek \u2264 29.0263",
+ "C3": "\u2022 inventory_adjustment_time > 9.99854\n\u2022 productivity > 0.209791\n\u2022 standard_workweek \u2264 29.0263",
+ "C10": "\u2022 0.209791 < productivity \u2264 0.278085\n\u2022 29.0263 < standard_workweek \u2264 38.486",
+ "C2": "\u2022 29.0263 < standard_workweek \u2264 38.486\n\u2022 productivity > 0.278085",
+ "C16": "\u2022 productivity \u2264 0.140105\n\u2022 standard_workweek > 38.486",
+ "C7": "\u2022 0.140105 < productivity \u2264 0.167961\n\u2022 standard_workweek > 38.486",
+ "C5": "\u2022 0.167961 < productivity \u2264 0.198339\n\u2022 standard_workweek > 38.486",
+ "C13": "\u2022 0.198339 < productivity \u2264 0.213956\n\u2022 standard_workweek > 38.486",
+ "C11": "\u2022 0.213956 < productivity \u2264 0.270324\n\u2022 38.486 < standard_workweek \u2264 48.1224",
+ "C9": "\u2022 0.213956 < productivity \u2264 0.270324\n\u2022 standard_workweek > 48.1224",
+ "C4": "\u2022 38.486 < standard_workweek \u2264 45.3022\n\u2022 productivity > 0.270324",
+ "C1": "\u2022 productivity > 0.270324\n\u2022 standard_workweek > 45.3022"
+}

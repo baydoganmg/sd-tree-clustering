@@ -1,0 +1,12 @@
+depth,variable,count,freq
+0,productivity,2,0.2
+0,standard_workweek,8,0.8
+1,productivity,16,1.6
+1,standard_workweek,4,0.4
+2,inventory_adjustment_time,8,0.8
+2,productivity,20,2.0
+2,standard_workweek,12,1.2
+3,inventory_adjustment_time,12,1.2
+3,minimum_order_processing_time,2,0.2
+3,productivity,16,1.6
+3,standard_workweek,39,3.9

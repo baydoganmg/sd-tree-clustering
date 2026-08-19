@@ -1,0 +1,15 @@
+depth,variable,threshold
+0,desired_completed_family_size_normal,2.3824498746713583
+1,desired_completed_family_size_normal,1.9393946217745797
+2,desired_completed_family_size_normal,1.2633789114556868
+3,policy_start_year,1995.0
+3,desired_completed_family_size_normal,1.7112429264620372
+2,desired_completed_family_size_normal,2.130761331069457
+3,industrial_material_emissions_factor,0.13279743642031502
+1,desired_completed_family_size_normal,3.3946745573341284
+2,desired_completed_family_size_normal,2.758219548056707
+3,industrial_material_emissions_factor,0.11775926434745823
+3,industrial_material_emissions_factor,0.13244171606032565
+2,policy_start_year,1995.0
+3,industrial_material_emissions_factor,0.1277061124788847
+3,desired_completed_family_size_normal,4.143449059736929

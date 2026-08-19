@@ -1,0 +1,9 @@
+feature,mean_ari,std_ari,n_reps,ari_drop
+desired_completed_family_size_normal,0.03888566666666667,0.00785357462136404,3,0.9611143333333333
+policy_start_year,0.688352,0.0,3,0.31164800000000004
+industrial_material_emissions_factor,0.759534,0.0,3,0.24046599999999996
+industrial_output_per_capita_desired,1.0,0.0,3,0.0
+average_life_of_land_normal,1.0,0.0,3,0.0
+average_life_of_industrial_capital_2,1.0,0.0,3,0.0
+technology_development_delay,1.0,0.0,3,0.0
+land_life_policy_implementation_time,1.0,0.0,3,0.0

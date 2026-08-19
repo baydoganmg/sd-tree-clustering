@@ -1,0 +1,10 @@
+[12:03:25] exp4 world3 w=1.0/0.1/0.1: leaves=15 ARI=1.0000 (3.2s)
+[12:03:28] exp4 world3 w=1.0/0.5/0.5: leaves=14 ARI=0.6817 (3.1s)
+[12:03:31] exp4 world3 w=1.0/0.0/0.0: leaves=15 ARI=0.9038 (3.0s)
+[12:03:34] exp4 world3 w=0.5/1.0/1.0: leaves=11 ARI=0.3888 (3.4s)
+[12:03:35] exp4 teacup w=1.0/0.1/0.1: leaves=15 ARI=1.0000 (0.8s)
+[12:03:36] exp4 teacup w=1.0/0.5/0.5: leaves=11 ARI=0.6059 (1.0s)
+[12:03:37] exp4 teacup w=1.0/0.0/0.0: leaves=15 ARI=0.9520 (0.9s)
+[12:03:38] exp4 teacup w=0.5/1.0/1.0: leaves=7 ARI=0.2674 (1.4s)
+[12:03:38] exp4 done -> /media/baydogan/files/Research/SD/TugrulMelis/TreeClustering_Article_Final/revision/results/fixwave/weights_ablation.csv
+[12:03:38] exp4 finished in 17s

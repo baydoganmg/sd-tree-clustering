@@ -1,0 +1,15 @@
+{
+ "C8": "\u2022 perception_delay \u2264 5.0545\n\u2022 temperature_adjustment_delay \u2264 5.11382",
+ "C6": "\u2022 5.0545 < perception_delay \u2264 10.3753\n\u2022 temperature_adjustment_delay \u2264 5.11382",
+ "C11": "\u2022 perception_delay > 10.3753\n\u2022 temperature_adjustment_delay \u2264 2.28031",
+ "C12": "\u2022 10.3753 < perception_delay \u2264 16.0726\n\u2022 2.28031 < temperature_adjustment_delay \u2264 5.11382",
+ "C13": "\u2022 2.28031 < temperature_adjustment_delay \u2264 5.11382\n\u2022 perception_delay > 16.0726",
+ "C10": "\u2022 5.11382 < temperature_adjustment_delay \u2264 9.13462\n\u2022 perception_delay \u2264 4.94536",
+ "C4": "\u2022 perception_delay \u2264 4.94536\n\u2022 temperature_adjustment_delay > 9.13462",
+ "C5": "\u2022 4.94536 < perception_delay \u2264 11.8907\n\u2022 5.11382 < temperature_adjustment_delay \u2264 9.93947",
+ "C1": "\u2022 4.94536 < perception_delay \u2264 11.8907\n\u2022 temperature_adjustment_delay > 9.93947",
+ "C7": "\u2022 5.11382 < temperature_adjustment_delay \u2264 7.497\n\u2022 perception_delay > 11.8907",
+ "C9": "\u2022 7.497 < temperature_adjustment_delay \u2264 9.65845\n\u2022 perception_delay > 11.8907",
+ "C2": "\u2022 9.65845 < temperature_adjustment_delay \u2264 15.5853\n\u2022 perception_delay > 11.8907",
+ "C3": "\u2022 perception_delay > 11.8907\n\u2022 temperature_adjustment_delay > 15.5853"
+}

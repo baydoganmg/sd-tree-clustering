@@ -1,0 +1,10 @@
+{
+ "n_leaves": 11,
+ "ari_vs_amplitude_reference": 0.27592682225744863,
+ "split_census": {
+  "desired_completed_family_size_normal": 8,
+  "policy_start_year": 2
+ },
+ "n_internal_nodes": 10,
+ "fit_seconds": 6.0
+}

@@ -1,0 +1,10 @@
+{
+ "case": "teacup",
+ "seed": 6,
+ "n": 1000,
+ "max_depth": 4,
+ "min_leaf": 30,
+ "policy_mode": "tied",
+ "features_mode": "paper",
+ "n_leaves": 13
+}

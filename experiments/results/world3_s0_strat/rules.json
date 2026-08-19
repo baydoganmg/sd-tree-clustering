@@ -1,0 +1,18 @@
+{
+ "C4": "\u2022 desired_completed_family_size_normal \u2264 1.58898\n\u2022 policy_start_year \u2264 1995",
+ "C3": "\u2022 desired_completed_family_size_normal \u2264 1.58898\n\u2022 policy_start_year > 1995",
+ "C16": "\u2022 1.58898 < desired_completed_family_size_normal \u2264 1.85253\n\u2022 industrial_material_emissions_factor \u2264 0.129009",
+ "C14": "\u2022 1.58898 < desired_completed_family_size_normal \u2264 1.85253\n\u2022 industrial_material_emissions_factor > 0.129009",
+ "C11": "\u2022 1.85253 < desired_completed_family_size_normal \u2264 2.14617\n\u2022 policy_start_year \u2264 1995",
+ "C13": "\u2022 1.85253 < desired_completed_family_size_normal \u2264 2.14617\n\u2022 policy_start_year > 1995",
+ "C15": "\u2022 2.14617 < desired_completed_family_size_normal \u2264 2.45839\n\u2022 industrial_material_emissions_factor \u2264 0.116677",
+ "C9": "\u2022 2.14617 < desired_completed_family_size_normal \u2264 2.45839\n\u2022 industrial_material_emissions_factor > 0.116677",
+ "C12": "\u2022 2.45839 < desired_completed_family_size_normal \u2264 2.84557\n\u2022 industrial_material_emissions_factor \u2264 0.109985",
+ "C8": "\u2022 2.45839 < desired_completed_family_size_normal \u2264 2.84557\n\u2022 industrial_material_emissions_factor > 0.109985",
+ "C6": "\u2022 2.84557 < desired_completed_family_size_normal \u2264 3.37243\n\u2022 industrial_material_emissions_factor \u2264 0.112539",
+ "C5": "\u2022 2.84557 < desired_completed_family_size_normal \u2264 3.37243\n\u2022 industrial_material_emissions_factor > 0.112539",
+ "C7": "\u2022 desired_completed_family_size_normal > 3.37243\n\u2022 industrial_material_emissions_factor \u2264 0.128057\n\u2022 policy_start_year \u2264 1975",
+ "C10": "\u2022 desired_completed_family_size_normal > 3.37243\n\u2022 industrial_material_emissions_factor > 0.128057\n\u2022 policy_start_year \u2264 1975",
+ "C1": "\u2022 3.37243 < desired_completed_family_size_normal \u2264 4.24687\n\u2022 policy_start_year > 1975",
+ "C2": "\u2022 desired_completed_family_size_normal > 4.24687\n\u2022 policy_start_year > 1975"
+}

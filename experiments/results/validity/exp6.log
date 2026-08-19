@@ -1,0 +1,12 @@
+[12:03:50] exp6 seed 0: low-fert leaves=2 policy_split=True (policy_year)
+[12:03:50] exp6 seed 1: low-fert leaves=2 policy_split=True (zero_population_growth_time)
+[12:03:50] exp6 seed 2: low-fert leaves=1 policy_split=True (zero_population_growth_time)
+[12:03:50] exp6 seed 3: low-fert leaves=0 policy_split=False (-)
+[12:03:50] exp6 seed 4: low-fert leaves=0 policy_split=False (-)
+[12:03:50] exp6 seed 5: low-fert leaves=2 policy_split=True (zero_population_growth_time)
+[12:03:50] exp6 seed 6: low-fert leaves=1 policy_split=True (fertility_control_effectiveness_time)
+[12:03:50] exp6 seed 7: low-fert leaves=2 policy_split=True (fertility_control_effectiveness_time)
+[12:03:50] exp6 seed 8: low-fert leaves=2 policy_split=True (zero_population_growth_time)
+[12:03:50] exp6 seed 9: low-fert leaves=2 policy_split=True (fertility_control_effectiveness_time)
+[12:03:50] exp6 done: recurrence fraction = 0.80 (8/10)
+[12:03:50] exp6 finished in 0s

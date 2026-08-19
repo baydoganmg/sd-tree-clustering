@@ -1,0 +1,18 @@
+{
+ "C4": "\u2022 desired_completed_family_size_normal \u2264 1.58898\n\u2022 zero_population_growth_time \u2264 1995",
+ "C8": "\u2022 desired_completed_family_size_normal \u2264 1.58898\n\u2022 zero_population_growth_time > 1995",
+ "C13": "\u2022 1.58898 < desired_completed_family_size_normal \u2264 1.87046\n\u2022 zero_population_growth_time \u2264 1995",
+ "C10": "\u2022 1.58898 < desired_completed_family_size_normal \u2264 1.87046\n\u2022 zero_population_growth_time > 1995",
+ "C15": "\u2022 1.87046 < desired_completed_family_size_normal \u2264 2.13076\n\u2022 industrial_material_emissions_factor \u2264 0.112977",
+ "C12": "\u2022 1.87046 < desired_completed_family_size_normal \u2264 2.13076\n\u2022 industrial_material_emissions_factor > 0.112977",
+ "C16": "\u2022 2.13076 < desired_completed_family_size_normal \u2264 2.38245\n\u2022 industrial_material_emissions_factor \u2264 0.132797",
+ "C14": "\u2022 2.13076 < desired_completed_family_size_normal \u2264 2.38245\n\u2022 industrial_material_emissions_factor > 0.132797",
+ "C9": "\u2022 2.38245 < desired_completed_family_size_normal \u2264 2.86953\n\u2022 industrial_material_emissions_factor \u2264 0.107932",
+ "C6": "\u2022 2.38245 < desired_completed_family_size_normal \u2264 2.86953\n\u2022 industrial_material_emissions_factor > 0.107932",
+ "C5": "\u2022 2.86953 < desired_completed_family_size_normal \u2264 3.47074\n\u2022 industrial_material_emissions_factor \u2264 0.11477",
+ "C7": "\u2022 2.86953 < desired_completed_family_size_normal \u2264 3.47074\n\u2022 industrial_material_emissions_factor > 0.11477",
+ "C11": "\u2022 3.47074 < desired_completed_family_size_normal \u2264 3.9399\n\u2022 industrial_material_emissions_factor \u2264 0.1115",
+ "C3": "\u2022 desired_completed_family_size_normal > 3.9399\n\u2022 industrial_material_emissions_factor \u2264 0.1115",
+ "C2": "\u2022 3.47074 < desired_completed_family_size_normal \u2264 4.17551\n\u2022 industrial_material_emissions_factor > 0.1115",
+ "C1": "\u2022 desired_completed_family_size_normal > 4.17551\n\u2022 industrial_material_emissions_factor > 0.1115"
+}

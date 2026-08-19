@@ -1,0 +1,5 @@
+variant,n_leaves,ari_vs_dtw_sum_tree,boundary_kappa
+dtw_sum_ref,15,1.0,0.8791
+dtw_axis_norm,15,0.9759,0.8815
+euclidean,15,0.5955,0.6272
+cid,12,0.5609,0.72

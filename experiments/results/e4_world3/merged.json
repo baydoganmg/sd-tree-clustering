@@ -1,0 +1,16 @@
+{
+ "ari_paper_vs_merged": 1.0,
+ "n_leaves_paper": 15,
+ "n_leaves_merged": 15,
+ "paper_split_vars": {
+  "desired_completed_family_size_normal": 8,
+  "industrial_material_emissions_factor": 4,
+  "policy_year": 1,
+  "fertility_control_effectiveness_time": 1
+ },
+ "merged_split_vars": {
+  "desired_completed_family_size_normal": 8,
+  "industrial_material_emissions_factor": 4,
+  "policy_start_year": 2
+ }
+}

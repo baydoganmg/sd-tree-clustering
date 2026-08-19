@@ -1,0 +1,14 @@
+depth,variable,count,freq
+0,desired_completed_family_size_normal,10,1.0
+1,desired_completed_family_size_normal,20,2.0
+2,desired_completed_family_size_normal,28,2.8
+2,fertility_control_effectiveness_time,7,0.7
+2,industrial_material_emissions_factor,3,0.3
+2,policy_year,1,0.1
+2,zero_population_growth_time,1,0.1
+3,average_life_of_industrial_capital_2,3,0.3
+3,desired_completed_family_size_normal,18,1.8
+3,fertility_control_effectiveness_time,6,0.6
+3,industrial_material_emissions_factor,42,4.2
+3,policy_year,3,0.3
+3,zero_population_growth_time,3,0.3

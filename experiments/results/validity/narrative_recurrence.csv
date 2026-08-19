@@ -1,0 +1,11 @@
+seed,has_low_fertility_policy_split,splitting_column,n_low_fertility_leaves,min_family_size_upper_bound
+0,True,policy_year,2,1.2634
+1,True,zero_population_growth_time,2,1.408
+2,True,zero_population_growth_time,1,1.3487
+3,False,,0,1.4727
+4,False,,0,1.5397
+5,True,zero_population_growth_time,2,1.3812
+6,True,fertility_control_effectiveness_time,1,1.4396
+7,True,fertility_control_effectiveness_time,2,1.4257
+8,True,zero_population_growth_time,2,1.4245
+9,True,fertility_control_effectiveness_time,2,1.4127

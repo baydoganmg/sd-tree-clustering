@@ -1,0 +1,17 @@
+{
+ "C10": "\u2022 2.24135 < desired_completed_family_size_normal \u2264 2.45633",
+ "C9": "\u2022 desired_completed_family_size_normal \u2264 1.42573\n\u2022 fertility_control_effectiveness_time \u2264 1995",
+ "C12": "\u2022 desired_completed_family_size_normal \u2264 1.42573\n\u2022 fertility_control_effectiveness_time > 1995",
+ "C3": "\u2022 1.42573 < desired_completed_family_size_normal \u2264 1.71004",
+ "C5": "\u2022 1.71004 < desired_completed_family_size_normal \u2264 1.97405",
+ "C13": "\u2022 1.97405 < desired_completed_family_size_normal \u2264 2.24135\n\u2022 industrial_material_emissions_factor \u2264 0.123425",
+ "C14": "\u2022 1.97405 < desired_completed_family_size_normal \u2264 2.24135\n\u2022 industrial_material_emissions_factor > 0.123425",
+ "C4": "\u2022 2.45633 < desired_completed_family_size_normal \u2264 2.93326\n\u2022 industrial_material_emissions_factor \u2264 0.136269",
+ "C11": "\u2022 2.45633 < desired_completed_family_size_normal \u2264 2.93326\n\u2022 industrial_material_emissions_factor > 0.136269",
+ "C7": "\u2022 2.93326 < desired_completed_family_size_normal \u2264 3.41561\n\u2022 industrial_material_emissions_factor \u2264 0.127453",
+ "C8": "\u2022 2.93326 < desired_completed_family_size_normal \u2264 3.41561\n\u2022 industrial_material_emissions_factor > 0.127453",
+ "C6": "\u2022 desired_completed_family_size_normal > 3.41561\n\u2022 fertility_control_effectiveness_time \u2264 1975\n\u2022 industrial_material_emissions_factor \u2264 0.165229",
+ "C15": "\u2022 desired_completed_family_size_normal > 3.41561\n\u2022 fertility_control_effectiveness_time \u2264 1975\n\u2022 industrial_material_emissions_factor > 0.165229",
+ "C2": "\u2022 3.41561 < desired_completed_family_size_normal \u2264 4.05865\n\u2022 fertility_control_effectiveness_time > 1975",
+ "C1": "\u2022 desired_completed_family_size_normal > 4.05865\n\u2022 fertility_control_effectiveness_time > 1975"
+}

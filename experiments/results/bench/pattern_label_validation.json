@@ -1,0 +1,135 @@
+{
+ "classes": [
+  "d1gra",
+  "d2grb",
+  "gr2db",
+  "nexgr",
+  "oscdc"
+ ],
+ "seed1": {
+  "leaf_majority_class": {
+   "8": "gr2db",
+   "9": "oscdc",
+   "10": "oscdc",
+   "22": "oscdc",
+   "23": "oscdc",
+   "24": "nexgr",
+   "25": "nexgr",
+   "26": "gr2db",
+   "27": "nexgr",
+   "28": "gr2db",
+   "29": "gr2db",
+   "30": "gr2db",
+   "31": "gr2db"
+  },
+  "confusion_matrix": [
+   [
+    0,
+    0,
+    3,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    3,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    468,
+    78,
+    9
+   ],
+   [
+    0,
+    0,
+    19,
+    257,
+    0
+   ],
+   [
+    0,
+    0,
+    32,
+    0,
+    131
+   ]
+  ],
+  "confusion_rows": "true class (order = classes)",
+  "per_class_f1": {
+   "d1gra": 0.0,
+   "d2grb": 0.0,
+   "gr2db": 0.8666666666666667,
+   "nexgr": 0.8412438625204582,
+   "oscdc": 0.8646864686468647
+  }
+ },
+ "seed0": {
+  "leaf_majority_class": {
+   "8": "oscdc",
+   "18": "gr2db",
+   "19": "gr2db",
+   "20": "oscdc",
+   "21": "oscdc",
+   "22": "oscdc",
+   "23": "oscdc",
+   "24": "nexgr",
+   "25": "nexgr",
+   "26": "gr2db",
+   "27": "nexgr",
+   "28": "gr2db",
+   "29": "gr2db",
+   "30": "gr2db",
+   "31": "gr2db"
+  },
+  "confusion_matrix": [
+   [
+    0,
+    0,
+    3,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    3
+   ],
+   [
+    0,
+    0,
+    445,
+    69,
+    41
+   ],
+   [
+    0,
+    0,
+    29,
+    246,
+    1
+   ],
+   [
+    0,
+    0,
+    17,
+    0,
+    146
+   ]
+  ],
+  "confusion_rows": "true class (order = classes)",
+  "per_class_f1": {
+   "d1gra": 0.0,
+   "d2grb": 0.0,
+   "gr2db": 0.8484270734032412,
+   "nexgr": 0.8324873096446701,
+   "oscdc": 0.8248587570621468
+  }
+ }
+}

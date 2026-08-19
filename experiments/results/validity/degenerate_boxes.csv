@@ -1,0 +1,4 @@
+case,n_clusters,n_boxed,n_too_small,n_degenerate_res_dims0,share_degenerate_of_boxed,density_range_degenerate
+teacup,15,12,3,11,0.9167,0.038-0.124
+world3,15,15,0,9,0.6,0.046-0.103
+invwf,15,15,0,14,0.9333,0.030-0.099

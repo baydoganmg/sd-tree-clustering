@@ -1,0 +1,11 @@
+{
+ "n_leaves": 15,
+ "ari_vs_amplitude_partition": 0.1338342923018386,
+ "split_vars": {
+  "standard_workweek": 6,
+  "inventory_adjustment_time": 5,
+  "manufacturing_cycle_time": 2,
+  "minimum_order_processing_time": 1
+ },
+ "amplitude_split_vars": null
+}

@@ -1,0 +1,5 @@
+{
+ "variable": "desired_completed_family_size_normal",
+ "threshold": 2.3824498746713583,
+ "provenance": "deterministic refit from cache/world3_s0_tied_dtw.npz + results/world3_s0/params.csv, 2026-08-19; partition identical to results/world3_s0/assignments.csv (match 1.0, 15 leaves)"
+}

@@ -1,0 +1,10 @@
+[12:01:00] exp2 industrial_output_per_capita_desired: rho=0.0026 p=0.3800 (4s)
+[12:01:03] exp2 average_life_of_industrial_capital_2: rho=0.0138 p=0.1310 (3s)
+[12:01:07] exp2 average_life_of_land_normal: rho=-0.0130 p=0.8430 (4s)
+[12:01:11] exp2 industrial_material_emissions_factor: rho=0.0481 p=0.0030 (4s)
+[12:01:14] exp2 desired_completed_family_size_normal: rho=0.8771 p=0.0010 (3s)
+[12:01:17] exp2 technology_development_delay: rho=-0.0072 p=0.6920 (3s)
+[12:01:18] exp2 policy_start_year: rho=0.0167 p=0.0730 (2s)
+[12:01:20] exp2 land_life_policy_implementation_time: rho=0.0042 p=0.2840 (2s)
+[12:01:20] exp2 done -> /media/baydogan/files/Research/SD/TugrulMelis/TreeClustering_Article_Final/revision/results/fixwave/mantel_per_param.csv
+[12:01:20] exp2 finished in 24s

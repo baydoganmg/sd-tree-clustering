@@ -1,0 +1,35 @@
+[12:01:50] exp1 industrial_output_per_capita_desired rep11: ARI=1.0000 leaves=15 (3.3s)
+[12:01:53] exp1 industrial_output_per_capita_desired rep12: ARI=1.0000 leaves=15 (3.0s)
+[12:01:56] exp1 industrial_output_per_capita_desired rep13: ARI=1.0000 leaves=15 (3.1s)
+[12:01:59] exp1 average_life_of_industrial_capital_2 rep11: ARI=1.0000 leaves=15 (3.0s)
+[12:02:02] exp1 average_life_of_industrial_capital_2 rep12: ARI=1.0000 leaves=15 (3.1s)
+[12:02:05] exp1 average_life_of_industrial_capital_2 rep13: ARI=1.0000 leaves=15 (3.0s)
+[12:02:08] exp1 average_life_of_land_normal rep11: ARI=1.0000 leaves=15 (3.1s)
+[12:02:11] exp1 average_life_of_land_normal rep12: ARI=1.0000 leaves=15 (3.0s)
+[12:02:14] exp1 average_life_of_land_normal rep13: ARI=1.0000 leaves=15 (3.1s)
+[12:02:17] exp1 industrial_material_emissions_factor rep11: ARI=0.7595 leaves=15 (3.1s)
+[12:02:20] exp1 industrial_material_emissions_factor rep12: ARI=0.7595 leaves=15 (3.1s)
+[12:02:23] exp1 industrial_material_emissions_factor rep13: ARI=0.7595 leaves=15 (3.2s)
+[12:02:27] exp1 desired_completed_family_size_normal rep11: ARI=0.0477 leaves=12 (3.6s)
+[12:02:30] exp1 desired_completed_family_size_normal rep12: ARI=0.0327 leaves=14 (3.4s)
+[12:02:34] exp1 desired_completed_family_size_normal rep13: ARI=0.0362 leaves=14 (3.2s)
+[12:02:37] exp1 technology_development_delay rep11: ARI=1.0000 leaves=15 (3.0s)
+[12:02:40] exp1 technology_development_delay rep12: ARI=1.0000 leaves=15 (3.0s)
+[12:02:43] exp1 technology_development_delay rep13: ARI=1.0000 leaves=15 (3.0s)
+[12:02:46] exp1 policy_start_year rep11: ARI=0.6884 leaves=15 (3.1s)
+[12:02:49] exp1 policy_start_year rep12: ARI=0.6884 leaves=15 (3.1s)
+[12:02:52] exp1 policy_start_year rep13: ARI=0.6884 leaves=15 (3.0s)
+[12:02:55] exp1 land_life_policy_implementation_time rep11: ARI=1.0000 leaves=15 (3.1s)
+[12:02:58] exp1 land_life_policy_implementation_time rep12: ARI=1.0000 leaves=15 (3.0s)
+[12:03:01] exp1 land_life_policy_implementation_time rep13: ARI=1.0000 leaves=15 (3.1s)
+[12:03:01] exp1 done ->
+                             feature  mean_ari  std_ari  n_reps  ari_drop
+desired_completed_family_size_normal  0.038886 0.007854       3  0.961114
+                   policy_start_year  0.688352 0.000000       3  0.311648
+industrial_material_emissions_factor  0.759534 0.000000       3  0.240466
+industrial_output_per_capita_desired  1.000000 0.000000       3  0.000000
+         average_life_of_land_normal  1.000000 0.000000       3  0.000000
+average_life_of_industrial_capital_2  1.000000 0.000000       3  0.000000
+        technology_development_delay  1.000000 0.000000       3  0.000000
+land_life_policy_implementation_time  1.000000 0.000000       3  0.000000
+[12:03:01] exp1 finished in 75s

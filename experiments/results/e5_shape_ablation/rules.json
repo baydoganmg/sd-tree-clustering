@@ -1,0 +1,17 @@
+{
+ "C11": "\u2022 45.8899 < standard_workweek \u2264 52.1157\n\u2022 inventory_adjustment_time \u2264 9.98823",
+ "C12": "\u2022 inventory_adjustment_time \u2264 10.2371\n\u2022 manufacturing_cycle_time \u2264 7.40769\n\u2022 standard_workweek \u2264 33.0591",
+ "C7": "\u2022 inventory_adjustment_time \u2264 10.2371\n\u2022 manufacturing_cycle_time > 7.40769\n\u2022 standard_workweek \u2264 33.0591",
+ "C1": "\u2022 inventory_adjustment_time > 10.2371\n\u2022 standard_workweek \u2264 29.9731",
+ "C10": "\u2022 29.9731 < standard_workweek \u2264 33.0591\n\u2022 inventory_adjustment_time > 10.2371",
+ "C3": "\u2022 33.0591 < standard_workweek \u2264 40.3064\n\u2022 inventory_adjustment_time \u2264 11.626",
+ "C6": "\u2022 40.3064 < standard_workweek \u2264 45.8899\n\u2022 inventory_adjustment_time \u2264 11.626",
+ "C2": "\u2022 33.0591 < standard_workweek \u2264 40.4896\n\u2022 inventory_adjustment_time > 11.626",
+ "C5": "\u2022 40.4896 < standard_workweek \u2264 45.8899\n\u2022 inventory_adjustment_time > 11.626",
+ "C8": "\u2022 45.8899 < standard_workweek \u2264 52.1157\n\u2022 inventory_adjustment_time > 9.98823\n\u2022 minimum_order_processing_time \u2264 2.05794",
+ "C9": "\u2022 45.8899 < standard_workweek \u2264 52.1157\n\u2022 inventory_adjustment_time > 9.98823\n\u2022 minimum_order_processing_time > 2.05794",
+ "C14": "\u2022 inventory_adjustment_time \u2264 10.2964\n\u2022 manufacturing_cycle_time \u2264 8.78224\n\u2022 standard_workweek > 52.1157",
+ "C4": "\u2022 inventory_adjustment_time > 10.2964\n\u2022 manufacturing_cycle_time \u2264 8.78224\n\u2022 standard_workweek > 52.1157",
+ "C15": "\u2022 inventory_adjustment_time \u2264 11.327\n\u2022 manufacturing_cycle_time > 8.78224\n\u2022 standard_workweek > 52.1157",
+ "C13": "\u2022 inventory_adjustment_time > 11.327\n\u2022 manufacturing_cycle_time > 8.78224\n\u2022 standard_workweek > 52.1157"
+}

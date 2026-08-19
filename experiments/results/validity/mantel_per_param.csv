@@ -1,0 +1,9 @@
+feature,spearman_rho,p_perm,n_pairs,n_perm
+industrial_output_per_capita_desired,0.002646,0.3800,19900,999
+average_life_of_industrial_capital_2,0.013753,0.1310,19900,999
+average_life_of_land_normal,-0.013020,0.8430,19900,999
+industrial_material_emissions_factor,0.048117,0.0030,19900,999
+desired_completed_family_size_normal,0.877079,0.0010,19900,999
+technology_development_delay,-0.007217,0.6920,19900,999
+policy_start_year,0.016671,0.0730,19900,999
+land_life_policy_implementation_time,0.004228,0.2840,19900,999

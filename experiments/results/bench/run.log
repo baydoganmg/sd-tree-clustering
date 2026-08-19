@@ -1,0 +1,70 @@
+[resub 13:58:40] start (OUT=/home/baydogan/Research/SD/TugrulMelis/TreeClustering_Article_Final/revision/results/resub)
+[sim teacup] 100/250 (0s)
+[sim teacup] 200/250 (0s)
+[resub 13:58:41] sim N=250: done in 1s
+[info] MV-DTW: N=250, A=2, T=101, weights=[1.0, 1.0], row_norm=none
+[resub 13:58:41] dtw N=250: 0s (tag teacup_s1_N250)
+[resub 13:58:41] exp1 N=250: leaves=6 kappa=0.793 sil=0.120 root=temperature_adjustment_delay@5.76
+[sim teacup] 100/500 (0s)
+[sim teacup] 200/500 (0s)
+[sim teacup] 300/500 (1s)
+[sim teacup] 400/500 (1s)
+[sim teacup] 500/500 (1s)
+[resub 13:58:43] sim N=500: done in 1s
+[info] MV-DTW: N=500, A=2, T=101, weights=[1.0, 1.0], row_norm=none
+[resub 13:58:43] dtw N=500: 1s (tag teacup_s1_N500)
+[resub 13:58:44] exp1 N=500: leaves=10 kappa=0.782 sil=0.139 root=temperature_adjustment_delay@4.70
+[sim teacup] 100/1000 (0s)
+[sim teacup] 200/1000 (0s)
+[sim teacup] 300/1000 (1s)
+[sim teacup] 400/1000 (1s)
+[sim teacup] 500/1000 (2s)
+[sim teacup] 600/1000 (2s)
+[sim teacup] 700/1000 (2s)
+[sim teacup] 800/1000 (3s)
+[sim teacup] 900/1000 (4s)
+[sim teacup] 1000/1000 (4s)
+[resub 13:58:48] sim N=1000: done in 5s
+[info] MV-DTW: N=1000, A=2, T=101, weights=[1.0, 1.0], row_norm=none
+[resub 13:58:51] dtw N=1000: 3s (tag teacup_s1_N1000)
+[resub 13:58:52] exp1 N=1000: leaves=13 kappa=0.688 sil=0.174 root=temperature_adjustment_delay@4.74
+[sim teacup] 100/2000 (0s)
+[sim teacup] 200/2000 (1s)
+[sim teacup] 300/2000 (1s)
+[sim teacup] 400/2000 (1s)
+[sim teacup] 500/2000 (2s)
+[sim teacup] 600/2000 (3s)
+[sim teacup] 700/2000 (4s)
+[sim teacup] 800/2000 (5s)
+[sim teacup] 900/2000 (5s)
+[sim teacup] 1000/2000 (6s)
+[sim teacup] 1100/2000 (7s)
+[sim teacup] 1200/2000 (8s)
+[sim teacup] 1300/2000 (8s)
+[sim teacup] 1400/2000 (9s)
+[sim teacup] 1500/2000 (10s)
+[sim teacup] 1600/2000 (11s)
+[sim teacup] 1700/2000 (12s)
+[sim teacup] 1800/2000 (14s)
+[sim teacup] 1900/2000 (15s)
+[sim teacup] 2000/2000 (16s)
+[resub 13:59:09] sim N=2000: done in 17s
+[info] MV-DTW: N=2000, A=2, T=101, weights=[1.0, 1.0], row_norm=none
+[resub 13:59:22] dtw N=2000: 13s (tag teacup_s1_N2000)
+[resub 13:59:30] exp1 N=2000: leaves=14 kappa=0.745 sil=0.190 root=temperature_adjustment_delay@3.90
+[resub 13:59:30] exp1 done -> /home/baydogan/Research/SD/TugrulMelis/TreeClustering_Article_Final/revision/results/resub/n_sweep.csv
+[resub 13:59:30] exp2 signal SD per axis: {'ART': np.float64(2.9503), 'PRT': np.float64(2.6508)}
+[info] MV-DTW: N=1000, A=2, T=101, weights=[1.0, 1.0], row_norm=none
+[resub 13:59:33] exp2 dtw sigma=0.05: 3s
+[resub 13:59:34] exp2 sigma=0.05: leaves=13 kappa=0.724 ARI=0.601
+[info] MV-DTW: N=1000, A=2, T=101, weights=[1.0, 1.0], row_norm=none
+[resub 13:59:37] exp2 dtw sigma=0.1: 3s
+[resub 13:59:38] exp2 sigma=0.1: leaves=13 kappa=0.679 ARI=0.869
+[info] MV-DTW: N=1000, A=2, T=101, weights=[1.0, 1.0], row_norm=none
+[resub 13:59:42] exp2 dtw sigma=0.2: 3s
+[resub 13:59:42] exp2 sigma=0.2: leaves=14 kappa=0.698 ARI=0.445
+[resub 13:59:42] exp2 done -> /home/baydogan/Research/SD/TugrulMelis/TreeClustering_Article_Final/revision/results/resub/noise_sweep.csv
+[resub 13:59:42] exp3 s=0.5: kappa_fixed=0.678 kappa_refit=0.678 flip_rate=0.045
+[resub 13:59:42] exp3 s=1.0: kappa_fixed=0.602 kappa_refit=0.602 flip_rate=0.083
+[resub 13:59:42] exp3 done -> /home/baydogan/Research/SD/TugrulMelis/TreeClustering_Article_Final/revision/results/resub/fuzzy_boundary.csv
+[resub 13:59:42] ALL DONE

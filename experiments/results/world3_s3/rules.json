@@ -1,0 +1,17 @@
+{
+ "C8": "\u2022 1.88084 < desired_completed_family_size_normal \u2264 2.10714",
+ "C5": "\u2022 desired_completed_family_size_normal \u2264 1.47271\n\u2022 fertility_control_effectiveness_time \u2264 1995",
+ "C9": "\u2022 desired_completed_family_size_normal \u2264 1.47271\n\u2022 fertility_control_effectiveness_time > 1995",
+ "C10": "\u2022 1.47271 < desired_completed_family_size_normal \u2264 1.88084\n\u2022 industrial_material_emissions_factor \u2264 0.123209",
+ "C11": "\u2022 1.47271 < desired_completed_family_size_normal \u2264 1.88084\n\u2022 industrial_material_emissions_factor > 0.123209",
+ "C12": "\u2022 2.10714 < desired_completed_family_size_normal \u2264 2.41558\n\u2022 industrial_material_emissions_factor \u2264 0.13649",
+ "C15": "\u2022 2.10714 < desired_completed_family_size_normal \u2264 2.41558\n\u2022 industrial_material_emissions_factor > 0.13649",
+ "C14": "\u2022 2.41558 < desired_completed_family_size_normal \u2264 2.85907\n\u2022 industrial_material_emissions_factor \u2264 0.105004",
+ "C4": "\u2022 2.41558 < desired_completed_family_size_normal \u2264 2.85907\n\u2022 industrial_material_emissions_factor > 0.105004",
+ "C7": "\u2022 2.85907 < desired_completed_family_size_normal \u2264 3.43362\n\u2022 industrial_material_emissions_factor \u2264 0.115797",
+ "C3": "\u2022 2.85907 < desired_completed_family_size_normal \u2264 3.43362\n\u2022 industrial_material_emissions_factor > 0.115797",
+ "C6": "\u2022 desired_completed_family_size_normal > 3.43362\n\u2022 fertility_control_effectiveness_time \u2264 1975\n\u2022 industrial_material_emissions_factor \u2264 0.129249",
+ "C13": "\u2022 desired_completed_family_size_normal > 3.43362\n\u2022 fertility_control_effectiveness_time \u2264 1975\n\u2022 industrial_material_emissions_factor > 0.129249",
+ "C2": "\u2022 3.43362 < desired_completed_family_size_normal \u2264 4.05753\n\u2022 fertility_control_effectiveness_time > 1975",
+ "C1": "\u2022 desired_completed_family_size_normal > 4.05753\n\u2022 fertility_control_effectiveness_time > 1975"
+}

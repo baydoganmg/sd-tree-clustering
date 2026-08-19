@@ -1,0 +1,9 @@
+variable,ari_after_permute,ari_drop,assignment_change_share
+desired_completed_family_size_normal,0.05855866626412326,0.9414413337358767,0.8181999999999998
+policy_start_year,0.6452547070695129,0.35474529293048707,0.2304
+industrial_material_emissions_factor,0.747891395543015,0.252108604456985,0.26399999999999996
+industrial_output_per_capita_desired,1.0,0.0,0.0
+average_life_of_land_normal,1.0,0.0,0.0
+average_life_of_industrial_capital_2,1.0,0.0,0.0
+technology_development_delay,1.0,0.0,0.0
+land_life_policy_implementation_time,1.0,0.0,0.0

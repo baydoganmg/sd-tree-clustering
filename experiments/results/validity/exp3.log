@@ -1,0 +1,5 @@
+[12:00:43] exp3 Y loaded (1000, 4, 201); computing shape DTW (cached to world3_s0_shape_dtw.npz)
+[info] MV-DTW: N=1000, A=4, T=201, weights=[1.0, 1.0, 1.0, 1.0], row_norm=none
+[12:01:14] exp3 shape DTW ready in 31s
+[12:01:20] exp3 done: leaves=11 ARI=0.2759 census={'desired_completed_family_size_normal': 8, 'policy_start_year': 2}
+[12:01:20] exp3 finished in 37s

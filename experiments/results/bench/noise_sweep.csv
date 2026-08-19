@@ -1,0 +1,5 @@
+sigma,n_leaves,kappa,ari_vs_clean,root_var,root_thr
+0.0,13,0.6877,1.0,temperature_adjustment_delay,4.74
+0.05,13,0.7241,0.6007,temperature_adjustment_delay,4.74
+0.1,13,0.6791,0.8687,temperature_adjustment_delay,5.2393
+0.2,14,0.6985,0.4448,temperature_adjustment_delay,7.1115

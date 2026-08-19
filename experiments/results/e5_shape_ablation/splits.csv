@@ -1,0 +1,15 @@
+depth,variable,threshold
+0,standard_workweek,45.88991954522066
+1,standard_workweek,33.05910563962673
+2,inventory_adjustment_time,10.23707609738934
+3,manufacturing_cycle_time,7.407688071218028
+3,standard_workweek,29.97309456898736
+2,inventory_adjustment_time,11.625976032886545
+3,standard_workweek,40.30635486613274
+3,standard_workweek,40.48955667741163
+1,standard_workweek,52.11572230727405
+2,inventory_adjustment_time,9.988231702842606
+3,minimum_order_processing_time,2.057941291244914
+2,manufacturing_cycle_time,8.78223637574471
+3,inventory_adjustment_time,10.296430451716432
+3,inventory_adjustment_time,11.327026598133529
